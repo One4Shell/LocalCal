@@ -1,0 +1,5 @@
+{
+  "name": "LocalCal",
+  "description": "A privacy-first, offline-capable Google Calendar clone that runs entirely in your browser using LocalStorage.",
+  "requestFramePermissions": []
+}
